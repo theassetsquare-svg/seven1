@@ -1,50 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"
-     xmlns:atom="http://www.w3.org/2005/Atom"
-     xmlns:dc="http://purl.org/dc/elements/1.1/"
-     xmlns:content="http://purl.org/rss/1.0/modules/content/">
-  <channel>
-    <title>대전세븐나이트 영탁 직통 — 둔산동 1등 부킹률</title>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>분리배출 수첩</title>
+  <link>https://x.nolcool.com/</link>
+  <atom:link href="https://x.nolcool.com/rss.xml" rel="self" type="application/rss+xml" />
+  <description>영수증은 종이가 아니라 종량제 봉투로, 국물 밴 컵라면 용기도 종량제 봉투로 버립니다. 정책브리핑 원문으로 확인한 헷갈리는 분리배출 7가지.</description>
+  <language>ko</language>
+  <lastBuildDate>Sun, 27 Dec 2026 22:00:00 +0900</lastBuildDate>
+  <item>
+    <title>신림그랑프리나이트 주차, 관악구 공영주차장 7곳</title>
+    <link>https://x.nolcool.com/sillim-grandprix-night-3/</link>
+    <guid isPermaLink="true">https://x.nolcool.com/sillim-grandprix-night-3/</guid>
+    <description>신림그랑프리나이트와 같은 주소에 르네상스쇼핑몰 주차장이 있습니다. 직선 303m부터 464m 사이의 가까운 공영주차장 일곱 곳도 적었습니다.</description>
+    <pubDate>Tue, 06 Oct 2026 09:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>영수증은 종이일까, 헷갈리는 분리배출 7가지 정리</title>
     <link>https://x.nolcool.com/</link>
-    <atom:link href="https://x.nolcool.com/rss.xml" rel="self" type="application/rss+xml" />
-    <description>대전 둔산동 세븐나이트 영탁 직통 라인. 4인1조 즉시 부킹·합석·테이블 예약. 평균 매칭 3분, 누적 후기 247건, 평점 4.9.</description>
-    <language>ko-KR</language>
-    <copyright>© 대전세븐나이트 영탁</copyright>
-    <pubDate>Thu, 10 Sep 2026 03:24:49 +0900</pubDate>
-    <lastBuildDate>Thu, 10 Sep 2026 03:24:49 +0900</lastBuildDate>
-    <ttl>60</ttl>
-    <image>
-      <url>https://x.nolcool.com/og.png</url>
-      <title>대전세븐나이트 영탁 직통</title>
-      <link>https://x.nolcool.com/</link>
-      <width>1200</width>
-      <height>1200</height>
-    </image>
-    <generator>대전세븐나이트 RSS</generator>
-    <category>대전세븐나이트</category>
-    <category>둔산동 세븐나이트</category>
-    <category>대전 부킹</category>
-
-    <item>
-      <title>대전세븐나이트 부킹 3분 매칭 | 토요일 자리 보장 — 영탁 직통</title>
-      <link>https://x.nolcool.com/</link>
-      <guid isPermaLink="true">https://x.nolcool.com/</guid>
-      <pubDate>Thu, 10 Sep 2026 03:24:49 +0900</pubDate>
-      <dc:creator>영탁</dc:creator>
-      <category>대전세븐나이트</category>
-      <description><![CDATA[대전세븐나이트 둔산동 직접 가본 사람만 아는 부킹 명소. 영탁이 토요일 마지막 자리까지 책임지는 4인1조 직통 라인. 후기 247건 누적, 평균 매칭 3분, 평점 4.9. 24시간 카톡·전화 직통 응대.]]></description>
-      <content:encoded><![CDATA[
-        <p><strong>대전세븐나이트 영탁 직통</strong>은 대전 둔산동 세븐나이트 웨이터 "영탁"가 운영하는 직통 예약 라인입니다.</p>
-        <ul>
-          <li>누적 후기 247건 / 평점 4.9</li>
-          <li>평균 매칭 3분 — 입장 직후 비빌 곳 즉시</li>
-          <li>토요일 마지막 자리 보장 (단골 라인)</li>
-          <li>여성팀 매너 매칭 — 같은 시간대 매너 좋은 남성팀과 직접 매칭</li>
-          <li>외지(세종·청주·천안) 우대 라인 별도</li>
-          <li>예약 = 워크인 동가, 수수료 0원</li>
-        </ul>
-        <p>전화 010-7770-0869 (24시간 카톡·전화, 평균 응답 1분)</p>
-      ]]></content:encoded>
-    </item>
-  </channel>
+    <guid isPermaLink="true">https://x.nolcool.com/</guid>
+    <description>영수증은 종이가 아니라 종량제 봉투로, 국물 밴 컵라면 용기도 종량제 봉투로 버립니다. 정책브리핑 원문으로 확인한 헷갈리는 분리배출 7가지.</description>
+    <pubDate>Sun, 27 Sep 2026 09:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>상봉역 메모장 — 역 앞에서 쓸모 있는 생활 정보 모음</title>
+    <link>https://x.nolcool.com/sangbong-station-notes/</link>
+    <guid isPermaLink="true">https://x.nolcool.com/sangbong-station-notes/</guid>
+    <description>상봉역 앞에서 알아 두면 쓸모 있는 생활 정보를 모았습니다. 첫차, ATM, 개방화장실, 카페, 식사할 곳, 공원 위치를 공개 지도 정보로 확인해 정리합니다.</description>
+    <pubDate>Sun, 27 Sep 2026 09:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>상봉동한국관나이트 6시 마감 뒤 7호선 첫차 시각 정리</title>
+    <link>https://x.nolcool.com/sangbong-hangukgwan-night-21/</link>
+    <guid isPermaLink="true">https://x.nolcool.com/sangbong-hangukgwan-night-21/</guid>
+    <description>상봉동한국관나이트는 새벽 6시에 문을 닫습니다. 상봉역 7호선 첫차는 석남 방면 5시 37분, 장암 방면 5시 42분이고 평일·주말이 같습니다.</description>
+    <pubDate>Sun, 27 Sep 2026 09:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>상봉동한국관나이트 초저녁에 가면, 18~20시 요일별 비교</title>
+    <link>https://x.nolcool.com/sangbong-hangukgwan-night-22/</link>
+    <guid isPermaLink="true">https://x.nolcool.com/sangbong-hangukgwan-night-22/</guid>
+    <description>상봉동한국관나이트 문 여는 저녁 6시부터 8시까지 카카오맵 방문 지표를 요일별로 모았습니다. 가장 한산한 초저녁은 일요일, 가장 붐비는 초저녁은 금요일입니다.</description>
+    <pubDate>Sun, 27 Sep 2026 09:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>상봉동한국관나이트 평일 새벽은 몇 시까지 붐빌까</title>
+    <link>https://x.nolcool.com/sangbong-hangukgwan-night-23/</link>
+    <guid isPermaLink="true">https://x.nolcool.com/sangbong-hangukgwan-night-23/</guid>
+    <description>상봉동한국관나이트의 평일 자정 뒤 흐름을 카카오맵 방문 지표로 봤습니다. 주중 새벽은 0시가 가장 높고 새벽 5시로 갈수록 빠르게 줄어듭니다.</description>
+    <pubDate>Sun, 27 Sep 2026 09:00:00 +0900</pubDate>
+  </item>
+</channel>
 </rss>

@@ -61,4 +61,3 @@ User-agent: Meta-ExternalFetcher
 Allow: /
 
 Sitemap: https://x.nolcool.com/sitemap.xml
-Sitemap: https://x.nolcool.com/rss.xml
